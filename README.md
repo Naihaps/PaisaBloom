@@ -71,7 +71,8 @@ PaisaBloom/
 
 ## 📸 Application Preview
 
-Screenshots will be added soon!
+<img width="1917" height="912" alt="dashboard png" src="https://github.com/user-attachments/assets/49b6fb99-82ca-41cf-a2a4-1e1636b6dc0c" />
+
 
 ## 🎯 Project Objective
 

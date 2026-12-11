@@ -372,22 +372,19 @@ elif page == "🌱 Daily Challenge":
         ]
         if remaining:
             st.session_state.challenge = random.choice(remaining)
-            st.rerun()
-        else:
-            st.success("All challenges completed! 🌷")
-
+          
     st.markdown("---")
     st.subheader("🏆 Your Progress")
     st.write(
         f"{len(st.session_state.completed_challenges)} "
         f"of {len(challenges)} challenges completed"
     )
-    progress = min(
-    1.0,
-    len(st.session_state.completed_challenges) / len(challenges)
-)
 
-st.progress(progress)
+    progress = min(
+        1.0,
+        len(st.session_state.completed_challenges) / len(challenges)
+    )
+    st.progress(progress)
 
 # ---------------- MONEY INSIGHTS ----------------
 elif page == "📊 Money Insights":
@@ -399,6 +396,7 @@ elif page == "📊 Money Insights":
     if expense_df.empty:
         st.info("Record some expenses to see your insights.")
     else:
+
         st.subheader("🍓 Spending by Category")
         category_totals = expense_df.groupby("Category")["Amount"].sum()
         st.bar_chart(category_totals)

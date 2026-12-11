@@ -4,6 +4,12 @@
 
 \<h3 align="center">Spend Smart. Save More. Bloom Brighter! 🌷\</h3>
 
+### 🌐 Live Demo
+
+Try PaisaBloom here:
+
+👉 https://paisabloom-ys3epofxamdqwh3xcqocjf.streamlit.app/
+
 ## 💗 About PaisaBloom
 
 PaisaBloom is a student-friendly personal finance management application built using Python and Streamlit.

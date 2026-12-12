@@ -1,89 +1,74 @@
-# 🌸 PaisaBloom
+# 🌱 PaisaBloom – Student Money Manager
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python)" />   \<img src="[https://img.shields.io/badge/Streamlit-App-red?style=for-the-badge&logo=streamlit](https://img.shields.io/badge/Streamlit-App-red?style=for-the-badge\&logo=streamlit)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge\&logo=pandas)" /> \</p>
+\<p align="center">   A smart and interactive money management application designed especially for students. \</p>
 
-\<h3 align="center">Spend Smart. Save More. Bloom Brighter! 🌷\</h3>
+## ✨ About the Project
 
-### 🌐 Live Demo
+PaisaBloom helps students manage their pocket money, track daily expenses, create savings goals, and develop better financial habits.
 
-Try PaisaBloom here:
+## 🚀 Features
 
-👉 https://paisabloom-ys3epofxamdqwh3xcqocjf.streamlit.app/
+- 💰 Pocket Money Management
+- 📊 Money Insights and Spending Reports
+- 🎯 Savings Goals Tracking
+- 📝 Daily Expense Management
+- 🌟 Daily Money-Saving Challenges
+- 📈 Budget Monitoring
+- 🎨 Student-Friendly Interface
 
-## 💗 About PaisaBloom
-
-PaisaBloom is a student-friendly personal finance management application built using Python and Streamlit.
-
-It helps students manage their pocket money, track daily expenses, set savings goals and develop healthy financial habits through interactive challenges and quizzes.
-
-## ✨ Features
-
-- 💰 **Money Dashboard** – View income, expenses and available balance.
-- 💳 **Money Activity** – Add and manage income and expenses.
-- 🎯 **Dream Fund** – Set savings targets and track progress.
-- 🌱 **Daily Challenges** – Complete saving challenges and earn Bloom Points.
-- 📊 **Money Insights** – Visualize spending patterns using charts.
-- 🧠 **Money Quiz** – Test your financial knowledge.
-- 📥 **Expense Report** – Download expense records as CSV.
-
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
 - Python
 - Streamlit
 - Pandas
+- Plotly
 
-## 🚀 Installation and Setup
+## 📸 Project Preview
 
-### 1. Clone the repository
+Explore the application and its money management features through the live demo.
+
+## 🌐 Live Demo
+
+[**Launch PaisaBloom 🚀**](https://paisabloom-ys3epofxamdqwh3xcqocjf.streamlit.app/)
+
+## 💻 Run Locally
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/Naihaps/PaisaBloom.git
 ```
 
-### 2. Open the project folder
+Navigate to the project folder:
 
 ```bash
 cd PaisaBloom
 ```
 
-### 3. Install dependencies
+Install dependencies:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-### 4. Run the application
+Run the application:
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
-## 📁 Project Structure
+## 🎯 Project Goal
 
-```text
-PaisaBloom/
-│
-├── app.py
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
-## 📸 Application Preview
-
-<img width="1917" height="912" alt="dashboard png" src="https://github.com/user-attachments/assets/49b6fb99-82ca-41cf-a2a4-1e1636b6dc0c" />
-
-
-## 🎯 Project Objective
-
-To make money management simple, engaging and accessible for students while encouraging smart spending and saving habits.
+To help students understand their spending habits, save money consistently, and build financial discipline through a simple and engaging application.
 
 ## 👩‍💻 Developer
 
 **Naiha P S**
 
-GitHub: [@Naihaps](https://github.com/Naihaps)
+B.Tech Information Technology Student
+
+[GitHub Profile](https://github.com/Naihaps)
 
 ---
 
-\<p align="center">   🌸 Save Smart. Spend Wisely. Bloom Brighter! 🌸 \</p>
+⭐ If you like this project, consider giving the repository a star!
